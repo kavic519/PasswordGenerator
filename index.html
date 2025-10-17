@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ch-zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>密码生成器</title>
+    <link rel="stylesheet" href="style.css"></link>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <h1>密码生成器</h1>
+        <div class="password-container">
+            <input type="text" readonly id="password" placeholder="请输入用户名">
+            <i class="fa-regular fa-copy" id="copy-btn" title="复制到剪贴板"></i>
+        </div>
+
+        <div class="options">
+            <div class="option">
+                <label for="length">密码长度</label>
+                <div class="range-container">
+                    <input type="range" id="length" min="6" max="24" value="12" />
+                    <span id="length-value">12</span>
+                </div>
+            </div>
+            
+            <div class="option">
+                <label for="uppercase">包含大写字母</label>
+                <input type="checkbox" id="uppercase" checked />
+            </div>
+
+            <div class="option">
+                <label for="lowercase">包含小写字母</label>
+                <input type="checkbox" id="lowercase" checked />
+            </div>
+
+            <div class="option">
+                <label for="numbers">包含数字</label>
+                <input type="checkbox" id="numbers" checked />
+            </div>
+
+            <div class="option">
+                <label for="symbols">包含特殊字符</label>
+                <input type="checkbox" id="symbols" checked />
+            </div>
+
+        </div>
+        
+        <button id="generate-btn">
+            <i class="fa-solid fa-key"></i>
+            生成密码
+        </button>
+
+        <div class="strength-container">
+            <p>密码强度: <span id="strength-label">中等</span></p>
+            <div class="strength-meter">
+                <div class="strength-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
